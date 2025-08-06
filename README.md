@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TodoApp - React Native To-Do List App
 
 A feature-rich React Native to-do list application with Google authentication, task management, progress tracking, and beautiful UI.
@@ -289,3 +290,6 @@ For support and questions:
 ---
 
 **Happy coding! 🎉** 
+=======
+# katomarantodo
+>>>>>>> aecf44fb9dedefc158d447ce401fcf54eb605a5f
